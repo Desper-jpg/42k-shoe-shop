@@ -5,7 +5,7 @@ const products = [
     { id: 3, name: "Designer Casuals", price: 23.0769230769 * 130, image: "assets/designer-casuals-(3).jpeg" },
     { id: 4, name: "NB 530 Black & White", price: 23.0769230769 * 130, image: "assets/NB-530-Black-&-White.jpeg"},
     { id: 5, name: "Asics Gel-Quantum 360", price: 27.6923076923 * 130, image: "assets/ASICS-GEL-Quantum-360.jpg" },
-    { id: 6, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpeg"},
+    { id: 6, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpg"},
     { id: 7, name: "Adidas Campus", price: 20 * 130, image: "assets/adidas-campus.jpg"},
     { id: 8, name: "Adidas Porsche Blue White", price: 21.5384615385 * 130, image: "assets/Adidas-Porsche-Blue-White.jpeg" },
     { id: 9, name: "New Balance 9060 Black & White", price: 27.6923076923 * 130, image: "assets/New-balance-black-&-white.jpg" }, 
@@ -97,7 +97,8 @@ const products = [
     { id: 95, name: "Valentino Garavani", price: 22.3 * 130, image: "assets/valentino-garavani.jpg"},
     { id: 96, name: "Single Sole Samba", price: 16.9230769231 * 130, image: "assets/Single-Sole-Samba.jpg"},
     { id: 97, name: "Vans Old Skool Black  & White", price: 19.2307692308 * 130, image: "assets/Vans-Old-Skool-Black-&-White.jpeg" },
-    { id: 5, name: "Nike Tn Deadpool", price: 33.0769230769 * 130, image: "assets/Nike-Tn-Deadpool.jpeg" }        
+    { id: 98, name: "Nike Tn Deadpool", price: 33.0769230769 * 130, image: "assets/Nike-Tn-Deadpool.jpeg" },
+    { id: 99, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpeg"}
     
 ];
 
