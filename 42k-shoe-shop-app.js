@@ -7,7 +7,7 @@ const products = [
     { id: 5, name: "Asics Gel-Quantum 360", price: 27.6923076923 * 130, image: "assets/ASICS-GEL-Quantum-360.jpg" },
     { id: 6, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpg"},
     { id: 7, name: "Adidas Campus", price: 20 * 130, image: "assets/adidas-campus.jpg"},
-    { id: 8, name: "Jordan 11", price: 21.5384615385 * 130, image: "assets/Jordan-11-Blue-&-White.jpg" },
+    { id: 8, name: "Jordan 11", price: 27.69230769230769 * 130, image: "assets/Jordan-11-Blue-&-White.jpg" },
     { id: 9, name: "New Balance 9060 Black & White", price: 27.6923076923 * 130, image: "assets/New-balance-black-&-white.jpg" }, 
     { id: 10, name: "Fabric Vans", price: 16.9230769231 * 130, image: "assets/FABRIC-VANS-(2).jpeg" },
     { id: 11, name: "Clarks", price: 26.9230769231 * 130, image: "assets/Clarks.jpg"},
