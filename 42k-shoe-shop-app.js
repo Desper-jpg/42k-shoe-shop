@@ -11,7 +11,7 @@ const products = [
     { id: 9, name: "New Balance 9060 Black & White", price: 27.6923076923 * 130, image: "assets/New-balance-black-&-white.jpg" }, 
     { id: 10, name: "Fabric Vans", price: 18.4615384615 * 130, image: "assets/FABRIC-VANS-(2).jpeg" },
     { id: 11, name: "Clarks", price: 29.2307692308 * 130, image: "assets/Clarks.jpg"},
-    { id: 12, name: "CloudTec-Kith(1)", price: 27.6923076923 * 130, image: "assets/CloudTec-Kith(1)"},
+    { id: 12, name: "CloudTec-Kith(1)", price: 27.6923076923 * 130, image: "assets/CloudTec-Kith.jpg(1)"},
     { id: 13, name: "Customize Air Force 1", price: 27.6923076923 * 130, image: "assets/Customize-air-force-1.jpg"},
     { id: 14, name: "White Air Force 1", price: 16.9230769231 * 130, image: "assets/white-air-force-1.jpg"},
     { id: 15, name: "Air Max 97", price: 27.6923076923 * 130, image: "assets/Air-max-97-(2).jpg" } ,
