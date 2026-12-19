@@ -4,7 +4,7 @@ const products = [
     { id: 2, name: "Puma Speedcat", price: 23.0769230769 * 130, image: "assets/speed-cat-(1).jpeg"},
     { id: 3, name: "Designer Casuals", price: 27.6923076923 * 130, image: "assets/designer-casuals-(3).jpeg" },
     { id: 4, name: "NB 530 Black & White", price: 21.5384615385 * 130, image: "assets/NB-530-Black-&-White.jpeg"},
-    { id: 5, name: "Asics Gel-Quantum 360", price: 29.2307692308 * 130, image: "assets/ASICS-GEL-Quantum-360.jpg" },
+    { id: 5, name: "Air Max 95", price: 27.6923076923 * 130, image: "assets/air-max-95.jpg" },
     { id: 6, name: "Nike Shox", price: 29.2307692308 * 130, image: "assets/Nike-Shox.jpg"},
     { id: 7, name: "Adidas Campus", price: 21.5384615385 * 130, image: "assets/adidas-campus.jpg"},
     { id: 8, name: "Jordan 11", price: 27.69230769230769 * 130, image: "assets/Jordan-11-Blue-&-White.jpg" },
@@ -15,9 +15,9 @@ const products = [
     { id: 13, name: "Customize Air Force 1", price: 27.6923076923 * 130, image: "assets/Customize-air-force-1.jpg"},
     { id: 14, name: "White Air Force 1", price: 16.9230769231 * 130, image: "assets/white-air-force-1.jpg"},
     { id: 15, name: "Air Max 97", price: 27.6923076923 * 130, image: "assets/Air-max-97-(2).jpg" } ,
-    { id: 16, name: "Lacoste Casuals", price: 21.5307692308 * 130, image: "assets/Lacoste-Casuals.jpeg"},
+    { id: 16, name: "Asics Gel-Quantum 360", price: 21.5307692308 * 130, image: "assets/ASICS-GEL-Quantum-360.jpg"},
     { id: 17, name: "Prada Thunder", price: 42.3076923077 * 130, image: "assets/prada-thunder.jpg"},
-    { id: 18, name: "Berluti Casuals", price: 26.1538461538 * 130, image: "assets/Berluti-Casuals-(2).jpeg"},
+    { id: 18, name: "Nike Shox R4", price: 29.2307692308 * 130, image: "assets/nike-shox-r4.jpg"},
     { id: 19, name: "New Balance 9060 Black Yellow", price: 27.6923076923 * 130, image: "assets/New-Balance-9060-Black-Yellow.jpeg" },
     { id: 20, name: "Dr. Martins", price: 29.2307692308 * 130, image: "assets/Dr-Martins.jpg" },
     { id: 21, name: "Women’s Sandals", price: 6.15384615385 * 130, image: "assets/Women’s-Sandals.jpeg"},
@@ -44,7 +44,7 @@ const products = [
     { id: 42, name: "Nike ultra lego", price: 31.5384615385 * 130, image: "assets/Nike-ultra-lego.jpg"},
     { id: 43, name: "Nike Air Max 97", price: 26.9230769231 * 130, image: "assets/Nike-Air-Max-9-(3).jpg"},
     { id: 44, name: "Adidas Gazelle ", price: 21.5384615385 * 130, image: "assets/Adidas-Gazelle-(2).jpg"},
-    { id: 45, name: "Pink Air Max Tn Thermoactive ", price: 30.7692307692 * 130, image: "assets/Pink-TN.jpeg"},
+    { id: 45, name: "Adidas Campus", price: 23.0769230769 * 130, image: "assets/adidas-campus.jpg"},
     { id: 46, name: "Suede Clogs", price: 13.8461538462 * 130, image: "assets/suede-clogs-(3).jpg"},
     { id: 47, name: "Designer Casuals", price: 23.0769230769 * 130, image: "assets/designer-casuals-(2).jpeg"},
     { id: 48, name: "On Cloud Waterproof", price: 29.2307692308 * 130, image: "assets/On-cloud-waterproof.jpg"},
@@ -55,7 +55,7 @@ const products = [
     { id: 53, name: "New Balance 2000", price: 29.2307692308 * 130, image: "assets/new-balance-2000.jpg"},
     { id: 54, name: "Jordan 4 Wet Cement", price: 26.1538461538 * 130, image: "assets/Jordan-4-wet-cement.jpg"},
     { id: 55, name: "Double Monk Strap Official Shoes", price: 21.5384615385 * 130, image: "assets/double-monk-strap-official-shoes.webp"},
-    { id: 56, name: "Clarks Leather Oxford Shoes", price: 16.1538461538 * 130, image: "assets/clarks-leather-oxford-shoes.webp"},
+    { id: 56, name: "Nike Mind 001", price: 26.1538461538 * 130, image: "assets/nike-mind-001.jpg"},
     { id: 57, name: "Nike Shox Red", price: 29.2307692308 * 130, image: "assets/nike-shox-red.jpg"},
     { id: 58, name: "Air Force 1 Valentines Pink", price: 26.92307692307692 * 130, image: "assets/air-force-1-valentines-pink.webp"},
     { id: 59, name: "Yezzy 700", price: 26.9230769231 * 130, image: "assets/yezzy-700.webp"},
@@ -99,7 +99,8 @@ const products = [
     { id: 97, name: "Vans Old Skool Black  & White", price: 19.2307692308 * 130, image: "assets/Vans-Old-Skool-Black-&-White.jpeg" },
     { id: 98, name: "Nike Tn Deadpool", price: 33.0769230769 * 130, image: "assets/Nike-Tn-Deadpool.jpeg" },
     { id: 99, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpeg"},
-    { id: 100, name: "Adidas Porsche Blue White", price: 21.5384615385 * 130, image: "assets/Adidas-Porsche-Blue-White.jpeg" }
+    { id: 100, name: "Adidas Porsche Blue White", price: 21.5384615385 * 130, image: "assets/Adidas-Porsche-Blue-White.jpeg" },
+    { id: 101, name: "Lacoste Casuals", price: 29.2307692308 * 130, image: "assets/Lacoste-Casuals.jpeg" }
     
 ];
 
