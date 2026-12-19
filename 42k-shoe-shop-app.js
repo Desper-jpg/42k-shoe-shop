@@ -54,7 +54,7 @@ const products = [
     { id: 52, name: "Crocodile Mules", price: 26.1538461538 * 130, image: "assets/crocodile-mules.webp"},
     { id: 53, name: "New Balance 2000", price: 29.2307692308 * 130, image: "assets/new-balance-2000.jpg"},
     { id: 54, name: "Jordan 4 Wet Cement", price: 26.1538461538 * 130, image: "assets/Jordan-4-wet-cement.jpg"},
-    { id: 55, name: "Leather Cap-toe Official Shoes", price: 20 * 130, image: "assets/leather-cap-toe-official-shoes.webp"},
+    { id: 55, name: "Double Monk Strap Official Shoes", price: 21.5384615385 * 130, image: "assets/Double-Monk-Strap-Official-Shoes.webp"},
     { id: 56, name: "Clarks Leather Oxford Shoes", price: 16.1538461538 * 130, image: "assets/clarks-leather-oxford-shoes.webp"},
     { id: 57, name: "Nike Shox Red", price: 29.2307692308 * 130, image: "assets/nike-shox-red.jpg"},
     { id: 58, name: "Air Force 1 Valentines Pink", price: 26.92307692307692 * 130, image: "assets/air-force-1-valentines-pink.webp"},
