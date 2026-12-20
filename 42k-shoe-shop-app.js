@@ -25,7 +25,7 @@ const products = [
     { id: 23, name: "Vans", price: 17.6923076923 * 130, image: "assets/Vans.jpg"},
     { id: 24, name: "Air Force 1", price: 24.6153846154 * 130, image: "assets/air-force-1.jpg"},
     { id: 25, name: "Air Jordan 4 Military Black", price: 26.1538461538 * 130, image: "assets/Air-Jordan-4-Military-Black.jpeg"},
-    { id: 26, name: "Air Max 95", price: 26.92307692307692 * 130, image: "assets/air-max-95.jpg"},
+    { id: 26, name: "Air Max 95", price: 26.92307692307692 * 130, image: "assets/air-max-95 (2).jpg"},
     { id: 27, name: "Timberland Boots", price: 32.3076923077 * 130, image: "assets/Timberland-Boots.jpeg"},
     { id: 28, name: "New Balance 9060", price: 27.6923076923 * 130, image: "assets/new-balance-9060.jpg"},
     { id: 29, name: "Black & Green Vans", price: 18.4615384615 * 130, image: "assets/black-&-white-vans.jpg"},
