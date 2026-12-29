@@ -97,8 +97,8 @@ const products = [
     { id: 95, name: "Valentino Garavani", price: 22.3 * 130, image: "assets/valentino-garavani.jpg"},
     { id: 96, name: "Single Sole Samba", price: 16.9230769231 * 130, image: "assets/Single-Sole-Samba.jpg"},
     { id: 97, name: "Vans Old Skool Black  & White", price: 19.2307692308 * 130, image: "assets/Vans-Old-Skool-Black-&-White.jpeg" },
-    { id: 98, name: "Nike Tn Deadpool", price: 33.0769230769 * 130, image: "assets/Nike-Tn-Deadpool.jpeg" },
-    { id: 99, name: "Nike Shox", price: 33.0769230769 * 130, image: "assets/Nike-Shox.jpeg"},
+    { id: 98, name: "Nike Tn Deadpool", price: 26.9230769231 * 130, image: "assets/Nike-Tn-Deadpool.jpeg" },
+    { id: 99, name: "Nike Shox White & Red", price: 29.2307692308 * 130, image: "assets/Nike-shox-white.jpeg"},
     { id: 100, name: "Adidas Porsche Blue White", price: 21.5384615385 * 130, image: "assets/Adidas-Porsche-Blue-White.jpeg" },
     { id: 101, name: "Lacoste Casuals", price: 29.2307692308 * 130, image: "assets/Lacoste-Casuals.jpeg" }
     
