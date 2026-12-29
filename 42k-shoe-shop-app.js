@@ -67,7 +67,7 @@ const products = [
     { id: 65, name: "Sb Chron", price: 26.1538461538 * 130, image: "assets/sb-chron.webp"},
     { id: 66, name: "SB Jaritos", price: 24.6153846154 * 130, image: "assets/SB-jaritos.jpeg"},
     { id: 67, name: "Air Jordan-1 Low Black And White", price: 23.0769230769 * 130, image: "assets/air-jordan-1-low-black-and-white.webp"},
-    { id: 68, name: "Nocta X Nike Glide", price: 30.7692307692 * 130, image: "assets/nocta-x-nike-glide.webp"},
+    { id: 68, name: "Nocta X Nike Glide", price: 27.6923076923 * 130, image: "assets/nocta-x-nike-glide.webp"},
     { id: 69, name: "Nike Dunk Low(Active Fuchsia)", price: 26.9230769231 * 130, image: "assets/Nike-Dunk-Low.jpg"},
     { id: 70, name: "Slide Sandals", price: 21.5384615385 * 130, image: "assets/slide-sandals.jpg"},
     { id: 71, name: "SB Skate", price: 26.1538461538 * 130, image: "assets/SB-skate.jpeg"},
