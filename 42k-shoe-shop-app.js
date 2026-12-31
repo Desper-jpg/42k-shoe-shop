@@ -33,7 +33,7 @@ const products = [
     { id: 31, name: "Timberland Casual ", price: 23.0769230769 * 130, image: "assets/d&g-platform-low-top.jpg"},
     { id: 32, name: "New Balance 9060", price: 27.6923076923 * 130, image: "assets/New-Balance-9060.jpg"},
     { id: 33, name: "Air Max 97 Jayson Tatum", price: 26.1538461538 * 130, image: "assets/air-max-97.jpg"},
-    { id: 34, name: "Air Max 95 Camo", price: 26.9230769231 * 130, image: "assets/new-balance-990v3.jpg"},
+    { id: 34, name: "Air Max 95 Camo", price: 26.9230769231 * 130, image: "assets/new-balance-990v3.jpeg"},
     { id: 35, name: "Air Force 1", price: 27.6923076923 * 130, image: "assets/nike-air-force.jpg"},
     { id: 36, name: "Nike Air Zoom", price: 21.5384615385 * 130, image: "assets/nike-air-zoom.jpg"},
     { id: 37, name: "White & Blue Sb Dunk Low", price: 26.1538461538 * 130, image: "assets/white-&-blue-sb-dunk.jpeg"},
